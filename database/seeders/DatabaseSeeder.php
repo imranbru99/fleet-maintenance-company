@@ -251,5 +251,7 @@ Staff: unit status and appointment updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
